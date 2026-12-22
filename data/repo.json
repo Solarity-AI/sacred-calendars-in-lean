@@ -1,0 +1,113 @@
+{
+  "repo": "sacred-calendars-in-lean",
+  "title": "Sacred Calendars in Lean",
+  "lib": "CalendarsLean",
+  "site": "https://solarity-ai.github.io/sacred-calendars-in-lean/",
+  "lead": "60 cited readings on how Judaism, Christianity, Islam, Hinduism, Buddhism and Zoroastrianism keep time, side by side on 7 topics, beside 42 calendar rules in our own words and calendar arithmetic that Lean 4 checks against 40 published dates.",
+  "tradition": "Judaism, Christianity, Islam, Hinduism, Buddhism, Zoroastrianism",
+  "books": [
+    {
+      "id": "gregorian",
+      "name": "Gregorian"
+    },
+    {
+      "id": "julian",
+      "name": "Julian"
+    },
+    {
+      "id": "revised-julian",
+      "name": "Revised Julian"
+    },
+    {
+      "id": "hebrew",
+      "name": "Hebrew"
+    },
+    {
+      "id": "islamic",
+      "name": "Islamic"
+    },
+    {
+      "id": "saka",
+      "name": "Saka, Indian national"
+    },
+    {
+      "id": "hindu-lunisolar",
+      "name": "Hindu lunisolar"
+    },
+    {
+      "id": "thai",
+      "name": "Thai solar"
+    },
+    {
+      "id": "buddhist-lunisolar",
+      "name": "Buddhist lunisolar"
+    },
+    {
+      "id": "zoroastrian",
+      "name": "Zoroastrian"
+    }
+  ],
+  "canon_text": "rules",
+  "texts": [
+    {
+      "id": "rules",
+      "name": "42 calendar rules, in our own words",
+      "language": "en",
+      "license": "Solarity AI Use License",
+      "source": "https://github.com/Solarity-AI/sacred-calendars-in-lean/blob/main/data/SOURCES.md"
+    }
+  ],
+  "schools": [
+    {
+      "id": "judaism",
+      "name": "Judaism"
+    },
+    {
+      "id": "christianity",
+      "name": "Christianity"
+    },
+    {
+      "id": "sunni",
+      "name": "Sunni Islam"
+    },
+    {
+      "id": "shia",
+      "name": "Shia Islam"
+    },
+    {
+      "id": "hinduism",
+      "name": "Hinduism"
+    },
+    {
+      "id": "buddhism",
+      "name": "Buddhism"
+    },
+    {
+      "id": "zoroastrianism",
+      "name": "Zoroastrianism"
+    }
+  ],
+  "topics": [
+    "day-start",
+    "month-start",
+    "leap-rule",
+    "new-year",
+    "era",
+    "main-feast",
+    "variants"
+  ],
+  "scripture_names": [
+    "Bible",
+    "Quran",
+    "Torah",
+    "Avesta",
+    "Veda"
+  ],
+  "banned": [
+    "the true calendar",
+    "the correct calendar",
+    "the wrong calendar",
+    "the only calendar"
+  ],
+  "min_readings": 40
+}
