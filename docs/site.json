@@ -4,7 +4,49 @@
 "texts": [{"id": "rules", "name": "42 calendar rules, in our own words", "language": "en", "units": 42}],
 "schools": [{"id": "judaism", "name": "Judaism"}, {"id": "christianity", "name": "Christianity"}, {"id": "sunni", "name": "Sunni Islam"}, {"id": "shia", "name": "Shia Islam"}, {"id": "hinduism", "name": "Hinduism"}, {"id": "buddhism", "name": "Buddhism"}, {"id": "zoroastrianism", "name": "Zoroastrianism"}],
 "tables": [
-
+{"id": "calendars", "title": "The 10 calculated calendars", "note": "The same day, 12 September 2026, in each of them. A day that begins in the evening or at dawn is shown by its daylight.", "columns": ["Calendar", "Used by", "The day begins at", "12 September 2026"], "rows": [
+["Gregorian", "Western churches, and civil life almost everywhere", "midnight", "12 September 2026"],
+["Julian", "Orthodox churches, for Easter and in part for fixed feasts", "evening, in church use", "30 August 2026"],
+["Revised Julian", "Some Orthodox churches, for fixed feasts", "evening, in church use", "12 September 2026"],
+["Hebrew", "Judaism", "evening", "1 Tishri 5787"],
+["Islamic, counted", "Islam, for tables and conversion; feasts follow the observed or the official calendar", "sunset", "29 Rabi al-Awwal 1448"],
+["Saka, Indian national", "India, civil use beside the Hindu calendars", "midnight, in civil use", "21 Bhadra 1948"],
+["Thai solar, Buddhist era", "Thailand, civil use with the Buddhist era", "midnight, in civil use", "12 September 2569"],
+["Zoroastrian, Qadimi", "Zoroastrians, some communities", "dawn", "29 Ardibehesht 1396"],
+["Zoroastrian, Shahanshahi", "Zoroastrians, most Parsis", "dawn", "29 Frawardin 1396"],
+["Zoroastrian, Fasli", "Zoroastrians, some communities", "dawn", "26 Shahrivar 1396"]
+]},
+{"id": "new-years", "title": "New year's days from 2026 to 2030", "note": "In Gregorian dates. When 2 new years fall in 1 Gregorian year, the table shows the later one.", "columns": ["Calendar", "2026", "2027", "2028", "2029", "2030"], "rows": [
+["Gregorian", "2026-01-01, Thursday", "2027-01-01, Friday", "2028-01-01, Saturday", "2029-01-01, Monday", "2030-01-01, Tuesday"],
+["Julian", "2026-01-14, Wednesday", "2027-01-14, Thursday", "2028-01-14, Friday", "2029-01-14, Sunday", "2030-01-14, Monday"],
+["Revised Julian", "2026-01-01, Thursday", "2027-01-01, Friday", "2028-01-01, Saturday", "2029-01-01, Monday", "2030-01-01, Tuesday"],
+["Hebrew", "2026-09-12, Saturday", "2027-10-02, Saturday", "2028-09-21, Thursday", "2029-09-10, Monday", "2030-09-28, Saturday"],
+["Islamic, counted", "2026-06-17, Wednesday", "2027-06-06, Sunday", "2028-05-25, Thursday", "2029-05-15, Tuesday", "2030-05-04, Saturday"],
+["Saka, Indian national", "2026-03-22, Sunday", "2027-03-22, Monday", "2028-03-21, Tuesday", "2029-03-22, Thursday", "2030-03-22, Friday"],
+["Thai solar, Buddhist era", "2026-01-01, Thursday", "2027-01-01, Friday", "2028-01-01, Saturday", "2029-01-01, Monday", "2030-01-01, Tuesday"],
+["Zoroastrian, Qadimi", "2026-07-16, Thursday", "2027-07-16, Friday", "2028-07-15, Saturday", "2029-07-15, Sunday", "2030-07-15, Monday"],
+["Zoroastrian, Shahanshahi", "2026-08-15, Saturday", "2027-08-15, Sunday", "2028-08-14, Monday", "2029-08-14, Tuesday", "2030-08-14, Wednesday"],
+["Zoroastrian, Fasli", "2026-03-21, Saturday", "2027-03-21, Sunday", "2028-03-21, Tuesday", "2029-03-21, Wednesday", "2030-03-21, Thursday"]
+]},
+{"id": "easter", "title": "The 2 Easter Sundays from 2026 to 2035", "note": "Both in Gregorian dates. The Eastern rule takes 21 March and the full moon from the Julian calendar.", "columns": ["Year", "Western rule", "Eastern rule", "Weeks between them"], "rows": [
+["2026", "2026-04-05", "2026-04-12", "1"],
+["2027", "2027-03-28", "2027-05-02", "5"],
+["2028", "2028-04-16", "2028-04-16", "0"],
+["2029", "2029-04-01", "2029-04-08", "1"],
+["2030", "2030-04-21", "2030-04-28", "1"],
+["2031", "2031-04-13", "2031-04-13", "0"],
+["2032", "2032-03-28", "2032-05-02", "5"],
+["2033", "2033-04-17", "2033-04-24", "1"],
+["2034", "2034-04-09", "2034-04-09", "0"],
+["2035", "2035-03-25", "2035-04-29", "5"]
+]},
+{"id": "official-islamic", "title": "Islamic new year: counted and official", "note": "The counted calendar is a table of 30 years. The official calendar of Saudi Arabia (Umm al-Qura) follows the moon as astronomers calculate it, and is quoted here. Neither is the calendar of those who wait for the crescent to be seen.", "columns": ["Year", "Counted", "Official, as published", "Counted day is later by"], "rows": [
+["1420", "1999-04-17", "1999-04-17", "0 days"],
+["1423", "2002-03-15", "2002-03-15", "0 days"],
+["1446", "2024-07-08", "2024-07-07", "1 day"],
+["1447", "2025-06-27", "2025-06-26", "1 day"],
+["1448", "2026-06-17", "2026-06-16", "1 day"]
+]}
 ],
 "topics": [
 {"id": "day-start", "title": "When a day begins", "summary": "A day can open at nightfall, midnight, dawn or sunrise. The choice decides on which evening a feast starts and to which date a night belongs.", "keyVerses": ["hebrew 1:6", "islamic 1:5", "hindu-lunisolar 1:3", "zoroastrian 1:6"], "readings": [
