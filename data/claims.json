@@ -1,20 +1,31 @@
 {
  "proved": [
-  {"claim": "A Shahanshahi date falls exactly 30 days after the same Qadimi date, in every year", "theorem": "Scripture.Calendar.shahanshahi_offset", "file": "Scripture/Calendar/Solar.lean", "headline": true},
-  {"claim": "The rules give 26 published dates of 8 calendars", "theorem": "Scripture.Calendar.published_dates", "file": "Scripture/Calendar/Known.lean", "headline": true},
-  {"claim": "The rules give 14 published Easter Sundays, 7 Western and 7 Eastern", "theorem": "Scripture.Calendar.published_easter_dates", "file": "Scripture/Calendar/Known.lean", "headline": true},
+  {"claim": "A date of any of the 10 calendars, taken to any other and back, is the same date, from the day on which the other calendar begins", "theorem": "CalendarsLean.there_and_back", "file": "CalendarsLean/RoundTrip.lean", "headline": true},
+  {"claim": "From year 2 on, the Hebrew year has only 6 lengths, 353 to 355 days or 383 to 385 days in a leap year, and its New Year never falls on a Sunday, a Wednesday or a Friday", "theorem": "CalendarsLean.hebrew_year", "file": "CalendarsLean/Years.lean", "headline": true},
+  {"claim": "33 years of the counted Islamic calendar are 6, 7 or 8 days longer than 32 Gregorian years, whichever years are taken", "theorem": "CalendarsLean.thirty_three_for_thirty_two", "file": "CalendarsLean/Years.lean", "headline": true},
+  {"claim": "400 Julian years are exactly 3 days longer than 400 Gregorian years, whichever years are taken", "theorem": "CalendarsLean.three_days_in_four_centuries", "file": "CalendarsLean/Years.lean", "headline": true},
+  {"claim": "From 1 January 1941 on, the way there and back works between any 2 of the 10 calendars", "theorem": "CalendarsLean.from_1941", "file": "CalendarsLean/RoundTrip.lean"},
+  {"claim": "2 different days never have the same date in a calendar, from the day on which it begins", "theorem": "CalendarsLean.one_date_each", "file": "CalendarsLean/RoundTrip.lean"},
+  {"claim": "By both church rules Easter is a Sunday from 22 March to 25 April in every year: the Western rule in the Gregorian calendar, the Eastern rule in the Julian one", "theorem": "CalendarsLean.easter_range", "file": "CalendarsLean/Years.lean"},
+  {"claim": "30 years of the counted Islamic calendar always have 10,631 days", "theorem": "CalendarsLean.thirty_islamic_years", "file": "CalendarsLean/Years.lean"},
+  {"claim": "A Shahanshahi date falls exactly 30 days after the same Qadimi date, in every year", "theorem": "Scripture.Calendar.shahanshahi_offset", "file": "Scripture/Calendar/Solar.lean"},
+  {"claim": "The rules give 26 published dates of 8 calendars", "theorem": "Scripture.Calendar.published_dates", "file": "Scripture/Calendar/Known.lean"},
+  {"claim": "The rules give 14 published Easter Sundays, 7 Western and 7 Eastern", "theorem": "Scripture.Calendar.published_easter_dates", "file": "Scripture/Calendar/Known.lean"},
+  {"claim": "5 official Islamic new years that this repo quotes fall on the counted day or 1 day before it", "theorem": "CalendarsLean.official_is_near", "file": "CalendarsLean/Years.lean"},
+  {"claim": "The years the today page looks up follow each other without a gap from 2026 to 2050, in all 10 calendars", "theorem": "CalendarsLean.years_cover", "file": "CalendarsLean/Shown.lean"},
   {"claim": "Every rule a reading cites exists, and all 7 schools are present in each of the 7 topics", "theorem": "CalendarsLean.topics_ok", "file": "CalendarsLean/generated/Topics.lean"},
   {"claim": "The repo holds 60 readings", "theorem": "CalendarsLean.reading_count", "file": "CalendarsLean/generated/Topics.lean"}
  ],
  "not_proved": [
   {"claim": "Which calendar a community should keep", "why": "Lean checks the arithmetic of each rule; the readings stand side by side, with no verdict"},
   {"claim": "The dates of the observed Islamic calendar", "why": "A month that begins when the crescent is seen cannot be counted ahead; the counted calendar can differ by a day or 2"},
-  {"claim": "The dates of the official Saudi calendar (Umm al-Qura)", "why": "It follows the moon as astronomers calculate it"},
+  {"claim": "The dates of the official Saudi calendar (Umm al-Qura)", "why": "It follows the moon as astronomers calculate it; 5 published new years are quoted"},
   {"claim": "The dates of the Hindu lunisolar calendars", "why": "They need the places of the sun and the moon at sunrise, and differ by region"},
   {"claim": "The dates of the Buddhist lunisolar calendars", "why": "They are not calculated here; the Tibetan ones skip and double days by several systems"},
   {"claim": "That the calendars follow the sun and the moon in the sky", "why": "Every rule here is a count of days; the sky is not part of the proofs"},
   {"claim": "That these rules were kept in every century", "why": "Dates before a rule was in use, such as the Thai new year before 1941, are counted back from the rule of today"},
   {"claim": "At which hour the date changes", "why": "A day is 1 number here; the hour its date begins at is shown in words only"},
+  {"claim": "That the page in the browser makes no mistake", "why": "Lean prints its years, and the page compares itself with 60 days that Lean worked out; the script itself is not proven"},
   {"claim": "That a paraphrase or a rule in our own words matches its source", "why": "Lean cannot read the source; each one links to it and waits for a 2nd reader"}
  ]
 }

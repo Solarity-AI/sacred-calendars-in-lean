@@ -3,7 +3,7 @@
   "title": "Sacred Calendars in Lean",
   "lib": "CalendarsLean",
   "site": "https://solarity-ai.github.io/sacred-calendars-in-lean/",
-  "lead": "60 cited readings on how Judaism, Christianity, Islam, Hinduism, Buddhism and Zoroastrianism keep time, side by side on 7 topics, beside 42 calendar rules in our own words and calendar arithmetic that Lean 4 checks against 40 published dates.",
+  "lead": "10 calendars with fixed rules, from Jewish, Christian, Islamic, Indian, Buddhist and Zoroastrian use, with proofs in Lean 4 that a date goes to any other of them and back without loss, from the day that calendar begins. Beside them, 60 cited readings on how each tradition keeps time.",
   "tradition": "Judaism, Christianity, Islam, Hinduism, Buddhism, Zoroastrianism",
   "books": [
     {
@@ -109,5 +109,11 @@
     "the wrong calendar",
     "the only calendar"
   ],
-  "min_readings": 40
+  "min_readings": 40,
+  "pages": [
+    {
+      "title": "Today in 10 calendars",
+      "path": "today.html"
+    }
+  ]
 }
