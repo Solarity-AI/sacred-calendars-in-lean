@@ -1,0 +1,12 @@
+name = "sacred-calendars-in-lean"
+defaultTargets = ["Scripture", "CalendarsLean", "scripture"]
+
+[[lean_lib]]
+name = "Scripture"
+
+[[lean_lib]]
+name = "CalendarsLean"
+
+[[lean_exe]]
+name = "scripture"
+root = "Main"

@@ -1,0 +1,42 @@
+gregorian 1:1	A common year has 365 days and a leap year 366, with the extra day in February.
+gregorian 1:2	Every 4th year is a leap year, except the century years that 400 does not divide.
+gregorian 1:3	The Western Easter is the Sunday after the calculated full moon that falls on or after 21 March.
+gregorian 1:4	Years are counted from the incarnation of Jesus as Dionysius Exiguus reckoned it.
+gregorian 1:5	The civil year begins on 1 January; the Western church year begins with Advent.
+julian 1:1	Every 4th year is a leap year, with no exception.
+julian 1:2	The Eastern Easter is the Sunday after the full moon of the 19-year cycle that falls on or after 21 March of this calendar.
+julian 1:3	The Byzantine church year begins on 1 September.
+revised-julian 1:1	A century year is a leap year only when 900 leaves 200 or 600 as the remainder.
+revised-julian 1:2	Most churches that use it for fixed feasts keep the Julian rule for Easter.
+hebrew 1:1	A mean month lasts 29 days, 12 hours and 793 parts; an hour has 1,080 parts.
+hebrew 1:2	7 of every 19 years have a 13th month: years 3, 6, 8, 11, 14, 17 and 19 of the cycle.
+hebrew 1:3	When the mean new moon of Tishri falls at noon or later, the New Year waits for the next day.
+hebrew 1:4	The New Year does not stand on a Sunday, a Wednesday or a Friday; it moves on by 1 day.
+hebrew 1:5	2 rarer delays keep every year to 353, 354, 355, 383, 384 or 385 days.
+hebrew 1:6	A day begins in the evening.
+hebrew 1:7	Passover begins on 15 Nisan, 163 days before the next New Year.
+hebrew 1:8	Years are counted from the creation of the world, as Jewish tradition reckons it.
+islamic 1:1	In the counted (tabular) calendar 12 months of 30 and 29 days in turn make a year of 354 days.
+islamic 1:2	11 of every 30 years of the counted calendar have 1 more day, at the end of the last month.
+islamic 1:3	Several lists name the 11 leap years; they differ in a few places.
+islamic 1:4	Years are counted from the emigration to Medina: 1 Muharram of year 1 is 15 or 16 July 622 in the Julian calendar.
+islamic 1:5	A day begins at sunset.
+islamic 1:6	In the observed calendar a month begins when the new crescent is seen, or when a rule says that it can be seen.
+islamic 1:7	The fast fills the 9th month, Ramadan; the 2 feasts fall on 1 Shawwal and 10 Dhu al-Hijja.
+saka 1:1	The Indian national year begins on 22 March, or on 21 March in a Gregorian leap year.
+saka 1:2	Chaitra has 30 days (31 in a leap year), the next 5 months have 31 and the last 6 have 30.
+saka 1:3	Years are counted in the Saka era: the Gregorian year less 78, or less 79 before the new year in March.
+hindu-lunisolar 1:1	A lunar month ends at the new moon (amanta) or at the full moon (purnimanta), by region.
+hindu-lunisolar 1:2	A lunar month in which the sun enters no new sign is an added month and takes the name of the next.
+hindu-lunisolar 1:3	A day takes the lunar day (tithi) that is running at its sunrise.
+thai 1:1	Months and leap years are those of the Gregorian calendar.
+thai 1:2	Years are counted from the passing of the Buddha: since 1941 the Gregorian year and 543.
+buddhist-lunisolar 1:1	Months follow the moon with 29 or 30 days, and a 13th month is added in some years.
+buddhist-lunisolar 1:2	In the South Asian tradition Vesak falls on the full moon of the month Visakha; other communities keep other days.
+buddhist-lunisolar 1:3	Tibetan calendars skip and double lunar days, by several systems of calculation.
+zoroastrian 1:1	12 months of 30 days, each day with its own name, and 5 Gatha days make a year of 365 days.
+zoroastrian 1:2	The Shahanshahi and Qadimi calendars add no leap day.
+zoroastrian 1:3	The Shahanshahi calendar runs 30 days behind the Qadimi one.
+zoroastrian 1:4	The Fasli calendar begins on 21 March and adds a leap day in Gregorian leap years.
+zoroastrian 1:5	Years are counted from the crowning of Yazdegerd III in 632.
+zoroastrian 1:6	A day begins at dawn.
