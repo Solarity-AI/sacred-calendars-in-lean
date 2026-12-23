@@ -2,7 +2,7 @@
 
 # Sacred Calendars in Lean
 
-**Live site: https://solarity-ai.github.io/sacred-calendars-in-lean/** · **[Today in 10 calendars](https://solarity-ai.github.io/sacred-calendars-in-lean/today.html)**
+**Live demo:** https://solarity-ai.github.io/sacred-calendars-in-lean/ · **[Today in 10 calendars](https://solarity-ai.github.io/sacred-calendars-in-lean/today.html)**
 
 10 calendars with fixed rules, from Jewish, Christian, Islamic, Indian, Buddhist and Zoroastrian use, as arithmetic, with facts that Lean 4 (a proof language in which a machine checks every step) proves about them. 1 page shows any day from 2026 to 2050 in all 10. Beside them, 60 cited readings on 7 topics tell how each tradition keeps time.
 
@@ -31,25 +31,25 @@ It builds the proofs and runs every check. `bash start.sh --serve` also shows th
 ## What is proven, and what is not
 
 <!-- claims:start -->
-| Claim | Theorem | File |
-| --- | --- | --- |
-| A date of any of the 10 calendars, taken to any other and back, is the same date, from the day on which the other calendar begins | `there_and_back` | [CalendarsLean/RoundTrip.lean](CalendarsLean/RoundTrip.lean) |
-| From year 2 on, the Hebrew year has only 6 lengths, 353 to 355 days or 383 to 385 days in a leap year, and its New Year never falls on a Sunday, a Wednesday or a Friday | `hebrew_year` | [CalendarsLean/Years.lean](CalendarsLean/Years.lean) |
-| 33 years of the counted Islamic calendar are 6, 7 or 8 days longer than 32 Gregorian years, whichever years are taken | `thirty_three_for_thirty_two` | [CalendarsLean/Years.lean](CalendarsLean/Years.lean) |
-| 400 Julian years are exactly 3 days longer than 400 Gregorian years, whichever years are taken | `three_days_in_four_centuries` | [CalendarsLean/Years.lean](CalendarsLean/Years.lean) |
+| Claim | Theorem | File | State |
+| --- | --- | --- | --- |
+| A date of any of the 10 calendars, taken to any other and back, is the same date, from the day on which the other calendar begins | `there_and_back` | [CalendarsLean/RoundTrip.lean](CalendarsLean/RoundTrip.lean) | proven |
+| From year 2 on, the Hebrew year has only 6 lengths, 353 to 355 days or 383 to 385 days in a leap year, and its New Year never falls on a Sunday, a Wednesday or a Friday | `hebrew_year` | [CalendarsLean/Years.lean](CalendarsLean/Years.lean) | proven |
+| 33 years of the counted Islamic calendar are 6, 7 or 8 days longer than 32 Gregorian years, whichever years are taken | `thirty_three_for_thirty_two` | [CalendarsLean/Years.lean](CalendarsLean/Years.lean) | proven |
+| 400 Julian years are exactly 3 days longer than 400 Gregorian years, whichever years are taken | `three_days_in_four_centuries` | [CalendarsLean/Years.lean](CalendarsLean/Years.lean) | proven |
 
-| Not proven | Why |
-| --- | --- |
-| Which calendar a community should keep | Lean checks the arithmetic of each rule; the readings stand side by side, with no verdict |
-| The dates of the observed Islamic calendar | A month that begins when the crescent is seen cannot be counted ahead; the counted calendar can differ by a day or 2 |
-| The dates of the official Saudi calendar (Umm al-Qura) | It follows the moon as astronomers calculate it; 5 published new years are quoted |
-| The dates of the Hindu lunisolar calendars | They need the places of the sun and the moon at sunrise, and differ by region |
-| The dates of the Buddhist lunisolar calendars | They are not calculated here; the Tibetan ones skip and double days by several systems |
-| That the calendars follow the sun and the moon in the sky | Every rule here is a count of days; the sky is not part of the proofs |
-| That these rules were kept in every century | Dates before a rule was in use, such as the Thai new year before 1941, are counted back from the rule of today |
-| At which hour the date changes | A day is 1 number here; the hour its date begins at is shown in words only |
-| That the page in the browser makes no mistake | Lean prints its years, and the page compares itself with 60 days that Lean worked out; the script itself is not proven |
-| That a paraphrase or a rule in our own words matches its source | Lean cannot read the source; each one links to it and waits for a 2nd reader |
+| Claim | Why | State |
+| --- | --- | --- |
+| Which calendar a community should keep | Lean checks the arithmetic of each rule; the readings stand side by side, with no verdict | not proven |
+| The dates of the observed Islamic calendar | A month that begins when the crescent is seen cannot be counted ahead; the counted calendar can differ by a day or 2 | not proven |
+| The dates of the official Saudi calendar (Umm al-Qura) | It follows the moon as astronomers calculate it; 5 published new years are quoted | not proven |
+| The dates of the Hindu lunisolar calendars | They need the places of the sun and the moon at sunrise, and differ by region | not proven |
+| The dates of the Buddhist lunisolar calendars | They are not calculated here; the Tibetan ones skip and double days by several systems | not proven |
+| That the calendars follow the sun and the moon in the sky | Every rule here is a count of days; the sky is not part of the proofs | not proven |
+| That these rules were kept in every century | Dates before a rule was in use, such as the Thai new year before 1941, are counted back from the rule of today | not proven |
+| At which hour the date changes | A day is 1 number here; the hour its date begins at is shown in words only | not proven |
+| That the page in the browser makes no mistake | Lean prints its years, and the page compares itself with 60 days that Lean worked out; the script itself is not proven | not proven |
+| That a paraphrase or a rule in our own words matches its source | Lean cannot read the source; each one links to it and waits for a 2nd reader | not proven |
 
 All 15 claims with their proofs: [docs/what-is-proven.md](docs/what-is-proven.md).
 <!-- claims:end -->
