@@ -13,6 +13,10 @@ theorem there_and_back (a : Named) (_ : a ∈ calendars) (b : Named) (_ : b ∈ 
     (valid : a.cal.valid d = true) (begun : b.cal.start b.cal.first ≤ a.cal.toDay d) :
     b.cal.convert a.cal (a.cal.convert b.cal d) = d := a.cal.round_trip b.cal d valid begun
 
+/-- The year with which each calendar of the list begins here. -/
+theorem first_years : ∀ c ∈ calendars,
+    c.cal.first = if c.id = "hebrew" then 2 else if c.id = "thai" then 2484 else 1 := by decide +kernel
+
 /-- 1 January 1941 is the latest day on which a calendar of the list begins (the Thai one, with its present new year). -/
 theorem all_begun : ∀ c ∈ calendars, c.cal.start c.cal.first ≤ gregorian.toDay ⟨1941, 1, 1⟩ := by decide +kernel
 

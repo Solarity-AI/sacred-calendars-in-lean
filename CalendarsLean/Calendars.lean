@@ -37,7 +37,7 @@ def calendars : List Named := [
   { id := "hebrew", name := "Hebrew", users := "Judaism", dayStart := "evening", cal := hebrew,
     names12 := ["Tishri", "Heshvan", "Kislev", "Tevet", "Shevat", "Adar", "Nisan", "Iyar", "Sivan", "Tammuz", "Av", "Elul"],
     names13 := ["Tishri", "Heshvan", "Kislev", "Tevet", "Shevat", "Adar I", "Adar II", "Nisan", "Iyar", "Sivan", "Tammuz", "Av", "Elul"] },
-  { id := "islamic", name := "Islamic, counted", users := "Islam, for tables and conversion; feasts follow the observed or the official calendar", dayStart := "sunset",
+  { id := "islamic", name := "Islamic, counted", users := "Islam, for tables and conversion; most communities keep feasts by the observed or the official calendar", dayStart := "sunset",
     cal := tabular,
     names12 := ["Muharram", "Safar", "Rabi al-Awwal", "Rabi al-Thani", "Jumada al-Ula", "Jumada al-Akhira", "Rajab", "Shaban",
       "Ramadan", "Shawwal", "Dhu al-Qada", "Dhu al-Hijja"] },

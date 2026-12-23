@@ -11,7 +11,7 @@ def readings : List Reading := [
   { id := "judaism-maimonides-night-of-fifteen-nisan", verses := [⟨3, 1, 7⟩, ⟨3, 1, 6⟩], school := 0,
     scholar := "Maimonides", work := "Mishneh Torah, Leavened and Unleavened Bread, tr. Eliyahu Touger, Moznaim", locator := "Leavened and Unleavened Bread 6:1",
     url := "https://www.sefaria.org/Mishneh_Torah%2C_Leavened_and_Unleavened_Bread.6?lang=en",
-    claim := "Maimonides ties the duty to eat unleavened bread to the night of 15 Nisan, on the ground of Exodus 12:18. The date is a day of the lunar month, whatever weekday it is, and he applies it in every place and time.",
+    claim := "Maimonides ties the duty to eat unleavened bread to the night of 15 Nisan, on the ground of Exodus 12:18. The date is a day of the lunar month, and he applies it in every place and time.",
     rules := [], check := .open },
   { id := "christianity-holweck-sunday-after-the-full-moon", verses := [⟨0, 1, 3⟩], school := 1,
     scholar := "Frederick Holweck", work := "Easter, The Catholic Encyclopedia, vol. 5, 1909", locator := "Section on the date of the feast",
@@ -49,8 +49,8 @@ def readings : List Reading := [
     claim := "Access to Insight says Visakha Puja recalls the birth, the awakening and the final passing of the Buddha, all on the same full moon. The dates come from a traditional formula loosely based on the moon, so they do not always match the full moon in the sky.",
     rules := [], check := .open },
   { id := "zoroastrianism-gahambars-drift-with-the-calendar", verses := [⟨9, 1, 1⟩, ⟨9, 1, 2⟩], school := 6,
-    scholar := "Wikipedia contributors", work := "Gahanbar, Wikipedia", locator := "Introduction to the 6 festivals",
-    url := "https://en.wikipedia.org/wiki/Gahanbar",
+    scholar := "Wikipedia contributors", work := "Zoroastrian festivals, Wikipedia", locator := "Section Seasonal festivals",
+    url := "https://en.wikipedia.org/wiki/Zoroastrian_festivals",
     claim := "The article says the 6 seasonal feasts (Gahambars) follow the religious calendar. Because the Shahanshahi and Qadimi calendars add no leap time, their communities now keep these feasts many months before the seasons they were named for.",
     rules := [], check := .open }]
 
@@ -65,7 +65,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 7 schools is present. -/
 theorem topic_ok : topic.ok canon 7 = true := by decide +kernel
 

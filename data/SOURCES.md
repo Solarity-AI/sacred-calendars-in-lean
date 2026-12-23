@@ -6,9 +6,11 @@ The text of this repo is not scripture. It is a list of 42 calendar rules in our
 
 | File | Text | Taken from | License | SHA-256 |
 | --- | --- | --- | --- | --- |
-| data/text/rules.tsv | 42 rules of 10 calendars, English | Written for this repo from the pages below | [Solarity AI Use License](../LICENSE) | 3ea99148fec9bc18fd41939c3e80a3db1861ca0504a5596b18727cf652e1f43a |
+| data/text/rules.tsv | 42 rules under 10 headings, English | Written for this repo from the pages below | [Solarity AI Use License](../LICENSE) | 3ea99148fec9bc18fd41939c3e80a3db1861ca0504a5596b18727cf652e1f43a |
 
-Each rule is 1 line, `<calendar> 1:<number>`, a tab, then the rule.
+Each rule is 1 line, `<calendar> 1:<number>`, a tab, then the rule. 8 of the headings cover the 10 calculated calendars (the 3 Zoroastrian ones share 1); the Hindu and the Buddhist lunisolar calendars are only described.
+
+Rule zoroastrian 1:5 names the crowning of 632. The Fasli year is counted today as the Gregorian year less 630, so its year 1 begins on 21 March 631 and the crowning falls in its year 2 ([Wikipedia: Zoroastrian calendar](https://en.wikipedia.org/wiki/Zoroastrian_calendar)).
 
 ## The source of each rule
 
@@ -60,6 +62,8 @@ The pages were read on 2026-12-21. No 2nd reader has compared the rules with the
 
 The Saudi calendar (Umm al-Qura) follows the calculated moon. `official_is_near` compares 5 of its new years with the counted calendar: 1420 and 1423 from [R.H. van Gent](https://webspace.science.uu.nl/~gent0113/islam/ummalqura_rules.htm), 1446 to 1448 from the [Aladhan calendar service](https://aladhan.com/islamic-calendar-api), method UAQ.
 
-That page of van Gent also lists 1 Muharram 1392 as 16 March 1972. It lies 29 days after the counted day, 16 February 1972, so it is left out.
+These 5 lie within 1 day of the counted ones; in other years it can be 2 days. Against the new years 1343 to 1500 of the [hijridate](https://pypi.org/project/hijridate/) package, the counted day is 1 day earlier in 2 years, the same in 67, 1 day later in 86 and 2 days later in 3 (1402, 1410 and 1418).
+
+That page of van Gent also gives 1 Muharram 1392 as 16 March 1972. The Aladhan service gives 16 February 1972, which is also the counted day, so the month on that page looks like a slip and the date is left out.
 
 Readings are our own paraphrases; each names its source and links to it in `data/readings/`.
