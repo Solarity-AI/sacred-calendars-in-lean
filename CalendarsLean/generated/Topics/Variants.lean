@@ -9,9 +9,9 @@ open Scripture
 
 def readings : List Reading := [
   { id := "judaism-maimonides-second-day-in-the-diaspora", verses := [⟨3, 1, 1⟩, ⟨3, 1, 7⟩], school := 0,
-    scholar := "Maimonides", work := "Mishneh Torah, Sanctification of the New Month, tr. Eliyahu Touger, Moznaim", locator := "Sanctification of the New Month 5:5-6",
+    scholar := "Maimonides", work := "Mishneh Torah, Sanctification of the New Month, tr. Eliyahu Touger, Moznaim", locator := "Sanctification of the New Month 5:5-8",
     url := "https://www.sefaria.org/Mishneh_Torah%2C_Sanctification_of_the_New_Month.5?lang=en",
-    claim := "Maimonides says Jews in the land of Israel keep 1 day of each festival, while those in the diaspora keep 2. All follow the same fixed calendar, yet the Sages had the diaspora hold on to the custom from the time when the month was fixed by sighting.",
+    claim := "Maimonides says Jews in the land of Israel keep 1 day of each festival, except the New Year with 2, while those in the diaspora keep 2. All follow the same fixed calendar, yet the Sages had the diaspora hold on to the custom from the time when the month was fixed by sighting.",
     rules := [], check := .open },
   { id := "christianity-revised-julian-churches", verses := [⟨2, 1, 1⟩, ⟨2, 1, 2⟩, ⟨1, 1, 2⟩], school := 1,
     scholar := "Wikipedia contributors", work := "Revised Julian calendar, Wikipedia", locator := "Introduction, list of churches",
@@ -76,7 +76,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 7 schools is present. -/
 theorem topic_ok : topic.ok canon 7 = true := by decide +kernel
 

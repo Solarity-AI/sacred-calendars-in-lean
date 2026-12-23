@@ -21,7 +21,7 @@ def readings : List Reading := [
   { id := "christianity-oca-church-new-year-september", verses := [⟨1, 1, 3⟩, ⟨2, 1, 2⟩], school := 1,
     scholar := "Orthodox Church in America", work := "Lives of the Saints, Church New Year, oca.org", locator := "Entry for 1 September",
     url := "https://www.oca.org/saints/lives/2026/09/01/102447-church-new-year",
-    claim := "The Orthodox Church in America keeps the Church New Year on 1 September. It calls this day also the beginning of the Indiction, a term that comes from the tax cycle of the late Roman Empire.",
+    claim := "The Orthodox Church in America keeps the Church New Year on 1 September. It calls this day also the beginning of the Indiction, a term that it says was first used for taxes in Egypt.",
     rules := [], check := .open },
   { id := "sunni-companions-muharram-first-month", verses := [⟨4, 1, 4⟩], school := 2,
     scholar := "Islam Question and Answer", work := "Why Is the Age of Islam Based on the Beginning of Hijrah?, no. 176819, 2012", locator := "Section on the starting point of the calendar",
@@ -66,7 +66,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 7 schools is present. -/
 theorem topic_ok : topic.ok canon 7 = true := by decide +kernel
 

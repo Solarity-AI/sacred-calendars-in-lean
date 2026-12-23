@@ -13,6 +13,7 @@ Lean 4 checks every claim in the 1st table when `lake build` runs. Lean checks t
 | From year 2 on, the Hebrew year has only 6 lengths, 353 to 355 days or 383 to 385 days in a leap year, and its New Year never falls on a Sunday, a Wednesday or a Friday | `hebrew_year` | [CalendarsLean/Years.lean](../CalendarsLean/Years.lean) | proven |
 | 33 years of the counted Islamic calendar are 6, 7 or 8 days longer than 32 Gregorian years, whichever years are taken | `thirty_three_for_thirty_two` | [CalendarsLean/Years.lean](../CalendarsLean/Years.lean) | proven |
 | 400 Julian years are exactly 3 days longer than 400 Gregorian years, whichever years are taken | `three_days_in_four_centuries` | [CalendarsLean/Years.lean](../CalendarsLean/Years.lean) | proven |
+| Here the Hebrew calendar begins with its year 2, the Thai one with its year 2484 and each of the other 8 with its year 1 | `first_years` | [CalendarsLean/RoundTrip.lean](../CalendarsLean/RoundTrip.lean) | proven |
 | From 1 January 1941 on, the way there and back works between any 2 of the 10 calendars | `from_1941` | [CalendarsLean/RoundTrip.lean](../CalendarsLean/RoundTrip.lean) | proven |
 | 2 different days never have the same date in a calendar, from the day on which it begins | `one_date_each` | [CalendarsLean/RoundTrip.lean](../CalendarsLean/RoundTrip.lean) | proven |
 | By both church rules Easter is a Sunday from 22 March to 25 April in every year: the Western rule in the Gregorian calendar, the Eastern rule in the Julian one | `easter_range` | [CalendarsLean/Years.lean](../CalendarsLean/Years.lean) | proven |
@@ -31,15 +32,15 @@ Lean 4 checks every claim in the 1st table when `lake build` runs. Lean checks t
 | --- | --- | --- |
 | Which calendar a community should keep | Lean checks the arithmetic of each rule; the readings stand side by side, with no verdict | not proven |
 | The dates of the observed Islamic calendar | A month that begins when the crescent is seen cannot be counted ahead; the counted calendar can differ by a day or 2 | not proven |
-| The dates of the official Saudi calendar (Umm al-Qura) | It follows the moon as astronomers calculate it; 5 published new years are quoted | not proven |
+| The dates of the official Saudi calendar (Umm al-Qura) | It follows the moon as astronomers calculate it; 5 published new years are quoted. Against those of the hijridate package for 1343 to 1500, the counted new year falls between 1 day before and 2 days after | not proven |
 | The dates of the Hindu lunisolar calendars | They need the places of the sun and the moon at sunrise, and differ by region | not proven |
 | The dates of the Buddhist lunisolar calendars | They are not calculated here; the Tibetan ones skip and double days by several systems | not proven |
 | That the calendars follow the sun and the moon in the sky | Every rule here is a count of days; the sky is not part of the proofs | not proven |
-| That these rules were kept in every century | Dates before a rule was in use, such as the Thai new year before 1941, are counted back from the rule of today | not proven |
+| That these rules were kept in every century | Dates before a rule was in use, such as Gregorian dates before 1582, are counted back from the rule of today; the Thai calendar has no dates here before 1941 | not proven |
 | At which hour the date changes | A day is 1 number here; the hour its date begins at is shown in words only | not proven |
 | That the page in the browser makes no mistake | Lean prints its years, and the page compares itself with 60 days that Lean worked out; the script itself is not proven | not proven |
 | That a paraphrase or a rule in our own words matches its source | Lean cannot read the source; each one links to it and waits for a 2nd reader | not proven |
 
 ## How to check it yourself
 
-`bash start.sh` builds the proofs and runs every check. `python3 tools/audit.py` then prints which axioms the claims rest on: only Lean's standard `propext`, `Classical.choice` and `Quot.sound` pass, and `sorry`, `axiom` and `native_decide` fail the build.
+`bash start.sh` builds the proofs and runs every check. `python3 tools/audit.py` then reads the axioms behind every claim: only Lean's standard `propext`, `Classical.choice` and `Quot.sound` pass, and a `sorry`, `axiom` or `native_decide` fails the check.

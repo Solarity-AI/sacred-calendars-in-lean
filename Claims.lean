@@ -9,6 +9,7 @@ import CalendarsLean
 #print axioms CalendarsLean.hebrew_year
 #print axioms CalendarsLean.thirty_three_for_thirty_two
 #print axioms CalendarsLean.three_days_in_four_centuries
+#print axioms CalendarsLean.first_years
 #print axioms CalendarsLean.from_1941
 #print axioms CalendarsLean.one_date_each
 #print axioms CalendarsLean.easter_range

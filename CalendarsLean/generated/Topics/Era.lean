@@ -51,7 +51,7 @@ def readings : List Reading := [
   { id := "zoroastrianism-biruni-from-the-death-of-yazdegerd", verses := [⟨9, 1, 5⟩], school := 6,
     scholar := "Al-Biruni", work := "The Chronology of Ancient Nations, tr. C. Edward Sachau, London, 1879", locator := "Chapter III, on the eras, margin p. 31",
     url := "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
-    claim := "Al-Biruni reports that the Magians date from the death of Yazdegerd and not from the start of his reign. His dynasty ended with him, and in his account they counted from that year in mourning for him and for the fall of their religion.",
+    claim := "Al-Biruni reports that the Magians date from the death of Yazdegerd. His dynasty ended with him, and in his account they counted from that year in mourning for him and for the fall of their religion.",
     rules := [], check := .open }]
 
 def tensions : List Tension := [
@@ -66,7 +66,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 7 schools is present. -/
 theorem topic_ok : topic.ok canon 7 = true := by decide +kernel
 

@@ -11,7 +11,7 @@ def readings : List Reading := [
   { id := "judaism-mishnah-day-follows-night", verses := [⟨3, 1, 6⟩], school := 0,
     scholar := "Mishnah", work := "Mishnah Chullin, William Davidson Edition, English on Sefaria", locator := "Chullin 5:5",
     url := "https://www.sefaria.org/Mishnah_Chullin.5?lang=en",
-    claim := "The Mishnah rules on an offering law that the day follows the night, so 1 day runs from evening through the next daytime. Shimon ben Zoma draws this from the wording of the first day of creation in Genesis 1:5.",
+    claim := "For the law that an animal and its young are not slaughtered on 1 day, the Mishnah rules that the day follows the night, so 1 day runs from evening through the next daytime. Shimon ben Zoma draws this from the wording of the first day of creation in Genesis 1:5.",
     rules := [], check := .open },
   { id := "christianity-general-norms-midnight-to-midnight", verses := [⟨0, 1, 3⟩, ⟨0, 1, 5⟩], school := 1,
     scholar := "Catholic Church, Roman Rite", work := "General Norms for the Liturgical Year and the Calendar, 1969, English text at catholicculture.org", locator := "No. 3",
@@ -61,7 +61,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 7 schools is present. -/
 theorem topic_ok : topic.ok canon 7 = true := by decide +kernel
 

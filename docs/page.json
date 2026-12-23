@@ -101,6 +101,11 @@
    "headline": true
   },
   {
+   "claim": "Here the Hebrew calendar begins with its year 2, the Thai one with its year 2484 and each of the other 8 with its year 1",
+   "theorem": "CalendarsLean.first_years",
+   "file": "CalendarsLean/RoundTrip.lean"
+  },
+  {
    "claim": "From 1 January 1941 on, the way there and back works between any 2 of the 10 calendars",
    "theorem": "CalendarsLean.from_1941",
    "file": "CalendarsLean/RoundTrip.lean"
@@ -167,7 +172,7 @@
   },
   {
    "claim": "The dates of the official Saudi calendar (Umm al-Qura)",
-   "why": "It follows the moon as astronomers calculate it; 5 published new years are quoted"
+   "why": "It follows the moon as astronomers calculate it; 5 published new years are quoted. Against those of the hijridate package for 1343 to 1500, the counted new year falls between 1 day before and 2 days after"
   },
   {
    "claim": "The dates of the Hindu lunisolar calendars",
@@ -183,7 +188,7 @@
   },
   {
    "claim": "That these rules were kept in every century",
-   "why": "Dates before a rule was in use, such as the Thai new year before 1941, are counted back from the rule of today"
+   "why": "Dates before a rule was in use, such as Gregorian dates before 1582, are counted back from the rule of today; the Thai calendar has no dates here before 1941"
   },
   {
    "claim": "At which hour the date changes",
